@@ -1,1 +1,7 @@
-Welcome to the Spring_Tutorial wiki!
+###Polymorphism Example
+```java
+	public drwaShape(Shape shape) {
+		shape.draw()
+	}
+```
+
