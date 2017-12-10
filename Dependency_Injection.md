@@ -1,5 +1,22 @@
 ###### Polymorphism Example
 
+Basic Class
+```java
+public Interface Shape {
+       public void draw();
+}
+
+public Triangle implements Shape {
+       @Override
+       public void draw() {}
+}
+
+public Circle implements Shape {
+       @Override
+       public void draw() {}
+}
+```
+     
 `Application` Class
 ```java
 	public drwaShapeMethod(Shape shape) {
@@ -7,14 +24,14 @@
 	}
 ```
 
-`Somewhereelse` Class
+`SomewhereElse` Class
 ```java
 	Shape shape = new Triangle();
 	myDrawMethod(shape);
 ```
 
-For now, we have `Triangle` object in `Application` class, we instantiate by hard-coded in `Somewhereelse` class.
-Instead, we want to have `Shape` in `Application` class to instruct draw method.
+For now, we have `Triangle` object in `Application` class, we instantiate by hard-coded in `SomewhereElse` class.
+Instead, we want to have `Shape` in `Application` class to call draw method.
 And We want someone to help us create `Triangle` object.
 
 So we create a new class:
